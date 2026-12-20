@@ -1,0 +1,84 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f6f7f9;overflow-x:hidden;color:#111}
+header{background:#111;color:#fff;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo-area{display:flex;gap:12px;align-items:center}.logo-area img{width:120px;height:120px;border-radius:10PX;object-fit:cover;border:none;background:#fff}
+.logo-area h1{font-size:24px;color:#ffcc00;line-height:1}.logo-area p{font-size:11px;letter-spacing:1px;color:#fff}
+nav{display:flex;gap:16px;align-items:center}nav a{color:#fff;text-decoration:none;font-size:14px}nav button{background:transparent;color:#fff;border:1px solid #fff;padding:7px 16px;border-radius:20px;cursor:pointer}
+.book-btn,.btn-yellow{background:#ffcc00!important;color:#000!important;padding:10px 20px!important;border-radius:25px;font-weight:700;text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;justify-content:center;padding:40px 5%;gap:30px;align-items:flex-start;background:#111;color:#fff;flex-wrap:wrap}.hero-text{flex:1;min-width:300px}.badge{background:#222;padding:7px 14px;border-radius:20px;font-size:12px;color:#ffcc00;border:1px solid #ffcc00}.hero h2{font-size:44px;line-height:1.1;margin:15px 0;color:#ffcc00}.hero-img{flex:1;min-width:300px}.hero-img img{width:100%;border-radius:20px;border:4px solid #ffcc00}
+.hero-btns{display:flex;gap:12px;margin:20px 0}.btn-white{background:#fff;color:#000;padding:11px 22px;border-radius:25px;text-decoration:none;font-weight:700}.stats{display:flex;gap:30px}.stats div{display:flex;flex-direction:column}.stats b{font-size:22px;color:#ffcc00}
+.title{text-align:center;font-size:30px;margin:35px 0 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;padding:0 5%}.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.1);padding-bottom:15px}.card img{width:100%;height:180px;object-fit:cover}.card h3,.card p{padding:10px 15px}.card button{margin:0 15px;background:#111;color:#ffcc00;border:none;padding:10px 18px;border-radius:20px;cursor:pointer}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:0 5%}.gallery img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+.about{display:flex;gap:30px;padding:40px 5%;align-items:center;flex-wrap:wrap;background:#fff;margin-top:40px}.about img{width:300px;height:350px;object-fit:cover;border-radius:15px;border:4px solid #ffcc00}.about div{flex:1;min-width:280px}
+.book-section{display:flex;gap:30px;background:#ffcc00;padding:35px 5%;flex-wrap:wrap}.book-section>div{flex:1}.book-section form{flex:1;background:#fff;padding:20px;border-radius:15px;display:flex;flex-direction:column;gap:12px}.book-section input,.book-section select,.book-section textarea{padding:12px;border:1px solid #ddd;border-radius:8px}.book-section button{background:#111;color:#ffcc00;padding:13px;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+footer{background:#111;color:#fff;text-align:center;padding:18px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);justify-content:center;align-items:center}.modal-box{background:#fff;padding:28px;border-radius:15px;width:90%;max-width:350px;position:relative;display:flex;flex-direction:column;gap:12px}.modal-box input{padding:12px;border:1px solid #ddd;border-radius:8px}.modal-box button{background:#ffcc00;padding:12px;border:none;border-radius:8px;font-weight:700}.close{position:absolute;right:15px;top:5px;font-size:26px;cursor:pointer}
+@media(max-width:700px){.hero h2{font-size:32px}nav{display:none}}
+.hero, .gallery, .about{
+  padding-left:10px !important;
+  padding-right:10px !important;
+}.card{color:#111 !important; padding:15px !important;}
+.card h3{color:#111 !important;}
+.card p{color:#444 !important;}
+.card video{height:200px !important; object-fit:cover;}
+section{
+  display: block !important;
+  width: 100% !important;
+  clear: both !important;
+  scroll-margin-top: 90px;
+}
+html{
+  scroll-behavior: smooth;
+}/* HOME - UPAR WALA FIX */
+#home{
+  display:flex !important;
+  flex-direction:row !important;
+  justify-content:space-between !important;
+  align-items:flex-start !important;
+  gap:18px !important;
+}
+#home .hero-text{flex:1.2 !important;max-width:480px !important}
+#home .about-box{flex:1 !important;max-width:360px !important;display:block !important}
+#home .hero-photo{flex:1 !important;max-width:320px !important;display:block !important}
+#home .hero-photo img{width:100% !important;height:auto !important}
+
+@media(max-width:700px){
+  #home{flex-direction:column !important}
+  #home .hero-text,#home .about-box,#home .hero-photo{max-width:100% !important}
+}/* FORM CHHOTA KARO */
+#book{
+  max-width:700px !important;
+  margin:30px auto !important;
+  padding:20px !important;
+}
+#book input, #book select, #book textarea{
+  padding:10px 12px !important;
+  font-size:14px !important;
+  margin-bottom:10px !important;
+}
+#book button{
+  padding:12px !important;
+  font-size:15px !important;
+}/* ABOUT + BOOK - DONO EK SIZE, NO GAP */
+#book{
+  max-width:100% !important;
+  margin:0 !important;
+  padding:15px !important;
+  width:100% !important;
+}
+#book > div{
+  display:flex !important;
+  gap:15px !important;
+  width:100% !important;
+  max-width:100% !important;
+  align-items:stretch !important;
+}
+#book > div > div{
+  flex:1 !important;
+  width:50% !important;
+  min-height:430px !important;
+}
+#book input, #book select{
+  width:100% !important;
+}body{ font-size:17px !important; font-weight:600 !important; }
+h1,h2,h3{ font-weight:800 !important; }
