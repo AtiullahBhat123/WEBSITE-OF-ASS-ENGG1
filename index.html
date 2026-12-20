@@ -187,13 +187,14 @@ function closePrice(){
 }
 </script>
 <!-- PRICE DRAWER END -->
-     <style>
-     .menu-btn{display:none}
-     @media(max-width:768px){
-     .menu-btn{display:block !important; font-size:28px; background:none; border:none; cursor:pointer}
-     nav{display:none; flex-direction:column; background:#fff; position:absolute; top:65px; right:10px; padding:15px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.2); z-index:99}
-     nav.show{display:flex !important}
-     }
-     </style>
+    <style>
+.menu-btn{display:none !important}
+@media(max-width:768px){
+header{position:relative !important}
+.menu-btn{display:block !important; font-size:30px !important; background:none !important; border:none !important; position:absolute !important; right:15px !important; top:15px !important; z-index:999 !important; color:#000 !important}
+nav{display:none !important}
+nav.show{display:flex !important; flex-direction:column !important; background:#fff !important; position:absolute !important; top:65px !important; right:10px !important; left:10px !important; padding:15px !important; border-radius:10px !important; box-shadow:0 5px 20px rgba(0,0,0,0.2) !important; z-index:998 !important}
+}
+</style>
 </body>
 </html>
